@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>آهنگ وفاداریم منیم آراز علیپور | دانلود و پخش آنلاین</title>
+  <meta name="description" content="دانلود و پخش آنلاین آهنگ وفاداریم منیم با صدای آراز علیپور. کیفیت بالا و کاور رسمی. وب‌سایت رسمی آراز علیپور.">
+  <meta name="keywords" content="آهنگ وفاداریم منیم, وفاداریم منیم آراز علیپور, دانلود آهنگ وفاداریم منیم, Araz Alipour">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://araz1388.github.io/vafadarim-manim.html">
+
+  <meta property="og:type" content="music.song">
+  <meta property="og:title" content="آهنگ وفاداریم منیم - آراز علیپور">
+  <meta property="og:description" content="پخش و دانلود آهنگ وفاداریم منیم با صدای آراز علیپور">
+  <meta property="og:image" content="https://araz1388.github.io/grok_1796481314139.jpg">
+  <meta property="og:url" content="https://araz1388.github.io/vafadarim-manim.html">
+
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f6f4ef; --surface: #fff; --ink: #141311; --ink-soft: #5a564e;
+      --gold: #c4a035; --gold-deep: #8f7420; --line: #e6e1d6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Vazirmatn', Tahoma, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.8; }
+    .wrap { width: min(520px, 92%); margin: 0 auto; padding: 40px 0; text-align: center; }
+    .cover { width: 280px; height: 280px; border-radius: 20px; object-fit: cover; margin: 0 auto 24px; box-shadow: 0 12px 40px rgba(0,0,0,0.12); }
+    h1 { font-size: 1.8rem; font-weight: 800; margin-bottom: 8px; }
+    .artist { color: var(--gold-deep); font-weight: 600; margin-bottom: 28px; }
+    audio { width: 100%; margin: 20px 0; }
+    .back { display: inline-block; margin-top: 30px; color: var(--gold-deep); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <img class="cover" src="grok_1796481314139.jpg" alt="کاور آهنگ وفاداریم منیم آراز علیپور">
+    <h1>وفاداریم منیم</h1>
+    <div class="artist">آراز علیپور</div>
+    <audio controls>
+      <source src="Vafadarim%20Manim.mp3" type="audio/mpeg">
+    </audio>
+    <br>
+    <a class="back" href="index.html">← بازگشت به صفحه اصلی</a>
+  </div>
+</body>
+</html>
