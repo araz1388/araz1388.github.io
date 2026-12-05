@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vafadarim Manim | Araz Alipour</title>
+<meta name="description" content="Vafadarim Manim - آهنگ جدید آراز علیپور">
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ min-height:100vh;
+ background:radial-gradient(circle at top,#45351b,#111 65%);
+ color:#fff;
+ font-family:Tahoma,Arial,sans-serif;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ padding:25px;
+}
+.player{
+ width:100%;
+ max-width:440px;
+ padding:28px;
+ text-align:center;
+ background:#191815;
+ border:1px solid #80652f;
+ border-radius:25px;
+ box-shadow:0 20px 60px #0009;
+}
+.brand{color:#d9b45c;letter-spacing:3px;font-size:13px}
+.cover{
+ width:100%;
+ aspect-ratio:1;
+ object-fit:cover;
+ border-radius:18px;
+ margin:25px 0;
+ box-shadow:0 10px 35px #000;
+}
+h1{font-size:27px;margin:10px 0}
+.artist{color:#c6bca7;margin-bottom:25px}
+audio{width:100%;margin:15px 0}
+.download{
+ display:inline-block;
+ background:linear-gradient(120deg,#e4c36e,#a77b2d);
+ color:#17130a;
+ text-decoration:none;
+ padding:13px 30px;
+ border-radius:30px;
+ font-weight:bold;
+ margin-top:15px;
+}
+.back{
+ display:block;
+ color:#d9b45c;
+ text-decoration:none;
+ margin-top:25px;
+}
+footer{color:#888;font-size:12px;margin-top:30px}
+</style>
+</head>
+<body>
+
+<div class="player">
+
+<div class="brand">ARAZ ALIPOUR</div>
+
+<img class="cover"
+src="grok_1796481314139.jpg"
+alt="Vafadarim Manim Cover">
+
+<h1>Vafadarim Manim</h1>
+
+<div class="artist">آراز علیپور | Araz Alipour</div>
+
+<audio controls preload="metadata">
+<source src="Vafadarim%20manim.mp3" type="audio/mpeg">
+مرورگر شما از پخش آهنگ پشتیبانی نمی‌کند.
+</audio>
+
+<a class="download"
+href="Vafadarim%20manim.mp3"
+download>
+دانلود آهنگ
+</a>
+
+<a class="back" href="index.html">
+بازگشت به صفحه اصلی
+</a>
+
+<footer>
+© Araz Alipour - All Rights Reserved
+</footer>
+
+</div>
+</body>
+</html>
