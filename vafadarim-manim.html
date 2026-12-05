@@ -1,1 +1,81 @@
 
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vafadarim Manim | Araz Alipour</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 25px;
+      background: linear-gradient(135deg, #101010, #292929);
+      color: white;
+      font-family: Tahoma, Arial, sans-serif;
+    }
+    .player {
+      width: 100%;
+      max-width: 390px;
+      padding: 25px;
+      text-align: center;
+      background: #202020;
+      border-radius: 22px;
+      box-shadow: 0 12px 40px #0008;
+    }
+    .cover {
+      width: 100%;
+      aspect-ratio: 1;
+      object-fit: cover;
+      border-radius: 16px;
+    }
+    h1 { font-size: 25px; margin: 22px 0 8px; }
+    .artist { color: #bbb; margin-bottom: 25px; }
+    audio { width: 100%; }
+    .download {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 22px;
+      border-radius: 25px;
+      background: #e0a52b;
+      color: #171717;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .back {
+      display: block;
+      margin-top: 25px;
+      color: #ddd;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <main class="player">
+    <img class="cover"
+      src="grok_1796481314139.jpg"
+      alt="Vafadarim Manim cover">
+
+    <h1>Vafadarim Manim</h1>
+    <div class="artist">Araz Alipour</div>
+
+    <audio controls preload="metadata">
+      <source src="Vafadarim%20manim.mp3" type="audio/mpeg">
+      مرورگر شما از پخش صدا پشتیبانی نمی‌کند.
+    </audio>
+
+    <a class="download"
+       href="Vafadarim%20manim.mp3"
+       download>
+      دانلود آهنگ
+    </a>
+
+    <a class="back" href="index.html">بازگشت به صفحه اصلی</a>
+  </main>
+</body>
+</html>
+
